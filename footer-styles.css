@@ -1,0 +1,372 @@
+/* Footer Styles - Updated to match design */
+.footer {
+  background: #1a1a1a !important;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 60px 0 0 !important;
+  margin-left: 100px;
+  color: #ffffff;
+  position: relative;
+}
+
+.footer-container {
+  max-width: 1400px !important;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+.footer-content {
+  display: grid !important;
+  grid-template-columns: 2.5fr 1.8fr 1.7fr !important;
+  gap: 50px !important;
+  margin-bottom: 50px;
+  padding-bottom: 40px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.footer-section {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Brand Section */
+.footer-brand {
+  max-width: 100%;
+}
+
+.footer-logo {
+  margin-bottom: 20px;
+}
+
+.footer-logo-text {
+  font-size: 32px;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0 0 8px 0;
+  letter-spacing: 2px;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.footer-tagline {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.8);
+  margin: 0 0 4px 0;
+  letter-spacing: 1px;
+  font-weight: 500;
+}
+
+.footer-tagline-sub {
+  font-size: 11px;
+  color: rgba(255, 255, 255, 0.6);
+  margin: 0 0 20px 0;
+  letter-spacing: 0.5px;
+}
+
+.footer-title {
+  font-size: 18px !important;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #ffffff;
+  letter-spacing: 0.5px;
+}
+
+.footer-description {
+  font-size: 14px;
+  line-height: 1.8 !important;
+  color: rgba(255, 255, 255, 0.7);
+  margin: 0;
+}
+
+/* Contact Section */
+.footer-contact {
+  display: flex;
+  flex-direction: column;
+  gap: 18px !important;
+}
+
+.footer-contact-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.footer-icon {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+  margin-top: 2px;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.footer-icon-purple {
+  color: #814AC8 !important;
+}
+
+.footer-link {
+  color: rgba(255, 255, 255, 0.8);
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.3s ease;
+  line-height: 1.6;
+}
+
+.footer-link:hover {
+  color: #814AC8 !important;
+  text-decoration: none;
+}
+
+.footer-phone-numbers {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.footer-address {
+  color: rgba(255, 255, 255, 0.8) !important;
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Information Links */
+.footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.footer-link-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.footer-link-icon {
+  width: 16px;
+  height: 16px;
+  color: #814AC8;
+  flex-shrink: 0;
+}
+
+/* Opening Hours & Social */
+.footer-hours-section {
+  margin-bottom: 30px;
+}
+
+.footer-hours {
+  display: flex !important;
+  align-items: flex-start;
+  gap: 12px;
+  margin-top: 0;
+}
+
+.footer-hours-text {
+  color: rgba(255, 255, 255, 0.8) !important;
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.footer-social-section {
+  margin-top: 0;
+}
+
+.footer-social-icons {
+  display: flex;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.footer-social-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #814AC8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.footer-social-icon svg {
+  width: 20px;
+  height: 20px;
+}
+
+.footer-social-icon:hover {
+  background: #9a5fd4;
+  transform: translateY(-2px);
+}
+
+/* Footer Bottom */
+.footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 25px 0 !important;
+  display: flex !important;
+  justify-content: space-between !important;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  flex-direction: row !important;
+  text-align: left !important;
+}
+
+.footer-copyright {
+  color: rgba(255, 255, 255, 0.7) !important;
+  font-size: 14px;
+  margin: 0;
+}
+
+.footer-powered {
+  color: rgba(255, 255, 255, 0.7) !important;
+  font-size: 14px;
+  margin: 0;
+}
+
+.footer-powered-link {
+  color: #814AC8 !important;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.footer-powered-link:hover {
+  color: #9a5fd4;
+  text-decoration: underline;
+}
+
+/* Scroll to Top Button */
+.scroll-to-top {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  width: 45px;
+  height: 45px;
+  background: #000000;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 4px;
+  color: #ffffff;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.scroll-to-top.visible {
+  opacity: 1;
+  visibility: visible;
+}
+
+.scroll-to-top:hover {
+  background: #1a1a1a;
+  border-color: rgba(255, 255, 255, 0.4);
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.4);
+}
+
+.scroll-to-top svg {
+  width: 20px;
+  height: 20px;
+}
+
+/* Footer Responsive */
+@media (max-width: 1200px) {
+  .footer-content {
+    grid-template-columns: 2fr 1.5fr 1.5fr !important;
+    gap: 40px;
+  }
+}
+
+@media (max-width: 1080px) {
+  .footer {
+    margin-left: 0 !important;
+    padding: 50px 0 0 !important;
+  }
+
+  .footer-container {
+    padding: 0 30px;
+  }
+
+  .footer-content {
+    grid-template-columns: 1fr 1fr !important;
+    gap: 40px;
+  }
+
+  .footer-brand {
+    grid-column: 1 / -1;
+  }
+
+  .footer-section:last-child {
+    grid-column: 1 / -1;
+  }
+
+  .scroll-to-top {
+    right: 20px;
+    bottom: 20px;
+  }
+}
+
+@media (max-width: 680px) {
+  .footer {
+    padding: 40px 0 0 !important;
+  }
+
+  .footer-container {
+    padding: 0 20px;
+  }
+
+  .footer-content {
+    grid-template-columns: 1fr !important;
+    gap: 35px;
+    padding-bottom: 30px;
+  }
+
+  .footer-logo-text {
+    font-size: 28px;
+  }
+
+  .footer-title {
+    font-size: 16px;
+    margin-bottom: 16px;
+  }
+
+  .footer-description,
+  .footer-link,
+  .footer-address,
+  .footer-hours-text {
+    font-size: 13px;
+  }
+
+  .footer-bottom {
+    padding: 20px 0 !important;
+    flex-direction: column !important;
+    text-align: center !important;
+    gap: 12px;
+  }
+
+  .footer-copyright,
+  .footer-powered {
+    font-size: 13px;
+  }
+
+  .scroll-to-top {
+    width: 40px;
+    height: 40px;
+    right: 15px;
+    bottom: 15px;
+  }
+
+  .scroll-to-top svg {
+    width: 18px;
+    height: 18px;
+  }
+}

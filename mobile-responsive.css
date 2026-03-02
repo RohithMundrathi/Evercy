@@ -1,0 +1,1007 @@
+/* ============================================
+   COMPREHENSIVE MOBILE RESPONSIVE STYLES
+   ============================================ */
+
+/* Mobile Menu Toggle - Hidden by default */
+.mobile-menu-toggle {
+  display: none;
+  border: none;
+  background: rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(10px);
+}
+
+.mobile-menu-toggle:focus {
+  outline: 2px solid rgba(129, 74, 200, 0.5);
+  outline-offset: 2px;
+}
+
+/* Base Mobile Styles (320px and up) */
+@media (max-width: 1080px) {
+  /* Sidebar - Convert to hamburger menu */
+  .sidebar {
+    width: 60px;
+    padding: 20px 0;
+  }
+
+  .sidebar-logo {
+    padding: 10px 5px;
+  }
+
+  .logo-img {
+    width: 40px;
+    height: 40px;
+  }
+
+  .nav-items {
+    gap: 40px;
+  }
+
+  .sidebar-item {
+    font-size: 9px;
+    padding: 15px 10px;
+    letter-spacing: 2px;
+  }
+
+  .social-links {
+    gap: 15px;
+    padding: 15px 0;
+  }
+
+  .social-icon {
+    width: 18px;
+    height: 18px;
+  }
+
+  .page {
+    padding-left: 60px;
+  }
+
+  /* Hero Section - Maintain Desktop Layout Structure */
+  .hero {
+    padding: 0 60px;
+    min-height: 100vh;
+  }
+
+  .hero-inner {
+    margin-left: -80px;
+    transform: translateY(-5%);
+  }
+
+  .hero-top {
+    font-size: 10px;
+    gap: 10px;
+  }
+
+  .hero-top .phone-numbers {
+    gap: 18px;
+  }
+
+  .hero-top .phone-link {
+    font-size: 10px;
+    gap: 7px;
+  }
+
+  .hero-top .phone-icon {
+    width: 13px;
+    height: 13px;
+  }
+
+  .hero-top .instagram-icon {
+    width: 17px;
+    height: 17px;
+  }
+
+  .hero-title h1 {
+    font-size: clamp(60px, 13vw, 150px);
+  }
+
+  .hero-subtitle {
+    font-size: clamp(9px, 1.1vw, 16px);
+    top: calc(50% + clamp(30px, 5.5vw, 70px));
+    left: calc(50% + clamp(50px, 8vw, 120px));
+  }
+
+  .can-wrapper {
+    width: clamp(250px, 35vw, 400px);
+  }
+
+  .right-tagline {
+    display: none; /* Hidden on tablet, shown only on smaller mobile */
+  }
+
+  /* Commitment Section */
+  .commitment-section {
+    padding: 60px 40px;
+  }
+
+  .commitment-inner {
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .commitment-copy {
+    text-align: center;
+  }
+
+  .commitment-heading {
+    font-size: 32px;
+  }
+
+  .commitment-text {
+    font-size: 15px;
+  }
+
+  .commitment-model {
+    max-width: 100%;
+    height: auto;
+  }
+}
+
+/* Tablet Styles (768px - 1080px) */
+@media (max-width: 880px) {
+  .page {
+    padding-left: 60px;
+  }
+
+  .sidebar {
+    width: 60px;
+  }
+
+  .hero {
+    padding: 0 40px;
+  }
+
+  .hero-inner {
+    margin-left: -60px;
+    transform: translateY(-5%);
+  }
+
+  .can-wrapper {
+    width: clamp(220px, 32vw, 350px);
+  }
+
+  .right-tagline {
+    display: none; /* Hidden on tablet */
+  }
+
+  .offer-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .offer-center {
+    order: -1;
+  }
+
+  .offer-splash-image {
+    max-width: 200px;
+    margin: 0 auto;
+  }
+
+  .india-inner {
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .india-content {
+    text-align: center;
+  }
+
+  .india-heading {
+    font-size: 32px;
+  }
+
+  .india-text {
+    font-size: 15px;
+  }
+
+  .india-stats {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+  }
+}
+
+/* Mobile Styles (480px - 768px) */
+@media (max-width: 680px) {
+  /* Hide sidebar on mobile, show hamburger menu */
+  .sidebar {
+    position: fixed;
+    left: -60px;
+    transition: left 0.3s ease;
+    z-index: 2000;
+  }
+
+  .sidebar.mobile-open {
+    left: 0;
+  }
+
+  /* Mobile Menu Toggle Button */
+  .mobile-menu-toggle {
+    display: flex;
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    width: 44px;
+    height: 44px;
+    background: rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 8px;
+    z-index: 2001;
+    cursor: pointer;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    padding: 10px;
+  }
+
+  .mobile-menu-toggle span {
+    width: 24px;
+    height: 2px;
+    background: #ffffff;
+    transition: all 0.3s ease;
+    border-radius: 2px;
+  }
+
+  .mobile-menu-toggle.active span:nth-child(1) {
+    transform: rotate(45deg) translate(7px, 7px);
+  }
+
+  .mobile-menu-toggle.active span:nth-child(2) {
+    opacity: 0;
+  }
+
+  .mobile-menu-toggle.active span:nth-child(3) {
+    transform: rotate(-45deg) translate(7px, -7px);
+  }
+
+  .page {
+    padding-left: 0;
+  }
+
+  /* Hero Section Mobile - Maintain Desktop Layout */
+  .hero {
+    padding: 0 20px;
+    min-height: auto;
+    padding-top: 0;
+    padding-bottom: 0;
+    margin-top: 80px; /* Push hero below fixed hamburger */
+  }
+
+  .hero-inner {
+    margin-left: -30px;
+    transform: translateY(0);
+    max-width: 100%;
+    padding: 0;
+    margin-top: 0;
+    margin-bottom: 0;
+    grid-template-rows: 1fr;
+    gap: 0;
+    align-items: center;
+    height: auto;
+    min-height: auto;
+  }
+
+  .hero-bottom {
+    display: none;
+  }
+
+  .hero-main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0;
+    position: relative;
+    padding: 0;
+    margin: 0;
+    min-height: auto;
+    height: auto;
+    width: 100%;
+  }
+
+  /* Hero Top - Hide on mobile */
+  .hero-top {
+    display: none;
+  }
+
+  .hero-top .phone-numbers {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .hero-top .phone-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: rgba(255, 255, 255, 0.8);
+    text-decoration: none;
+    font-size: 9px;
+    letter-spacing: 0.1em;
+    transition: color 0.3s ease;
+    min-height: 44px;
+  }
+
+  .hero-top .phone-link:hover {
+    color: #ffffff;
+  }
+
+  .hero-top .phone-icon {
+    width: 12px;
+    height: 12px;
+    stroke: currentColor;
+    flex-shrink: 0;
+  }
+
+  .hero-top .instagram-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: rgba(255, 255, 255, 0.8);
+    text-decoration: none;
+    transition: color 0.3s ease, transform 0.3s ease;
+    margin-left: 10px;
+    min-width: 44px;
+    min-height: 44px;
+  }
+
+  .hero-top .instagram-link:hover {
+    color: #ffffff;
+    transform: scale(1.1);
+  }
+
+  .hero-top .instagram-icon {
+    width: 16px;
+    height: 16px;
+    stroke: currentColor;
+    fill: none;
+  }
+
+  /* Hero Title - Scale proportionally, shift to right */
+  .hero-title {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    pointer-events: none;
+    transform: translateX(15px); /* Shift to the right */
+  }
+
+  .hero-title h1 {
+    font-size: clamp(48px, 12vw, 120px);
+    line-height: 0.82;
+    font-weight: 800;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: #f2f2f2;
+    margin: 0;
+    position: relative;
+  }
+
+  .hero-subtitle {
+    position: absolute;
+    font-size: clamp(8px, 1vw, 14px);
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.9);
+    margin: 0;
+    white-space: nowrap;
+    top: calc(50% + clamp(25px, 5vw, 60px));
+    left: calc(50% + clamp(35px, 6vw, 100px));
+    transform: translateX(-25%);
+  }
+
+  /* Can Wrapper - Maintain positioning */
+  .can-wrapper {
+    position: relative;
+    width: clamp(200px, 40vw, 350px);
+    margin: 0 auto;
+    transform: rotate(0deg);
+    transform-origin: center;
+  }
+
+  .can-image {
+    width: 100%;
+    height: auto;
+    display: block;
+    filter: drop-shadow(0 20px 40px rgba(0, 0, 0, 0.6));
+  }
+
+  /* Hero Shadow */
+  .hero-shadow {
+    position: absolute;
+    width: clamp(180px, 50vw, 280px);
+    height: clamp(50px, 12vw, 80px);
+    background: radial-gradient(circle at 50% 50%, rgba(0, 0, 0, 0.85), transparent 70%);
+    bottom: 12%;
+    left: 50%;
+    transform: translateX(-42%) rotate(-3deg);
+    opacity: 0.9;
+    filter: blur(16px);
+    pointer-events: none;
+  }
+
+  /* Right Tagline - Show below hero section on mobile */
+  .right-tagline {
+    display: block !important;
+    position: relative !important;
+    right: auto !important;
+    top: auto !important;
+    transform: none !important;
+    writing-mode: horizontal-tb !important;
+    text-orientation: mixed !important;
+    font-size: 11px;
+    line-height: 1.6;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.72);
+    max-height: none;
+    padding: 30px 20px 0 20px;
+    margin-top: 0;
+    text-align: center;
+    white-space: normal;
+    width: 100%;
+    order: 3; /* Place after can-wrapper */
+    z-index: 2;
+  }
+
+  .hero-title {
+    order: 1;
+    position: relative;
+  }
+
+  .can-wrapper {
+    order: 2;
+    position: relative;
+  }
+
+  /* Ensure hero doesn't overflow */
+  .hero {
+    overflow-x: hidden;
+  }
+
+  .hero-inner {
+    overflow: visible;
+  }
+
+  .hero-main {
+    overflow: visible;
+  }
+
+  /* Commitment Section Mobile */
+  .commitment-section {
+    padding: 0 20px 60px;
+    overflow-x: hidden;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .commitment-inner {
+    max-width: 100%;
+    width: 100%;
+    overflow-x: hidden;
+    box-sizing: border-box;
+  }
+
+  .commitment-copy {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+    box-sizing: border-box;
+  }
+
+  .commitment-heading {
+    font-size: 24px;
+    line-height: 1.3;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+  }
+
+  .commitment-text {
+    font-size: 14px;
+    line-height: 1.6;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+  }
+
+  .commitment-feature-list {
+    margin-top: 30px;
+    width: 100%;
+    overflow-x: hidden;
+    box-sizing: border-box;
+  }
+
+  .wpr-feature-list {
+    flex-wrap: wrap !important;
+    justify-content: flex-start !important;
+    gap: 20px !important;
+    width: 100%;
+    overflow-x: visible;
+  }
+
+  .wpr-feature-list-item {
+    flex: 1 1 auto;
+    min-width: 0;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+
+  .wpr-feature-list-content-wrap {
+    min-width: 0;
+    flex: 1;
+  }
+
+  .wpr-feature-list-title {
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    white-space: normal;
+  }
+
+  /* Bottles Section Mobile */
+  .bottles-section {
+    padding: 50px 20px;
+  }
+
+  .bottle-image {
+    max-width: 250px;
+  }
+
+  /* Offer Section Mobile */
+  .offer-section {
+    padding: 60px 20px 70px;
+  }
+
+  .offer-header {
+    margin-bottom: 40px;
+  }
+
+  .offer-eyebrow {
+    font-size: 10px;
+  }
+
+  .offer-title {
+    font-size: 20px;
+    letter-spacing: 0.12em;
+  }
+
+  .offer-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .offer-card {
+    flex-direction: column;
+    text-align: center;
+    gap: 15px;
+  }
+
+  .offer-icon {
+    margin: 0 auto;
+  }
+
+  .offer-card-title {
+    font-size: 18px;
+  }
+
+  .offer-card-text {
+    font-size: 14px;
+  }
+
+  /* India Section Mobile */
+  .india-section {
+    padding: 60px 20px;
+  }
+
+  .india-heading {
+    font-size: 24px;
+  }
+
+  .india-text {
+    font-size: 14px;
+  }
+
+  .india-stats {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .stat-item {
+    text-align: center;
+  }
+
+  .stat-number {
+    font-size: 36px;
+  }
+
+  /* Services Section Mobile */
+  .services-offer-section {
+    padding: 60px 20px;
+  }
+
+  .services-offer-heading {
+    font-size: 24px;
+  }
+
+  .services-offer-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .service-offer-card {
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+  }
+
+  .service-offer-icon {
+    margin: 0 auto;
+  }
+
+  .service-offer-title {
+    font-size: 18px;
+  }
+
+  .service-offer-text {
+    font-size: 14px;
+  }
+
+  /* Consultation Section Mobile */
+  .consultation-section {
+    padding: 60px 20px;
+  }
+
+  .consultation-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .consultation-map-container {
+    min-height: 250px;
+    border-radius: 12px;
+  }
+
+  .consultation-form-container {
+    padding: 24px;
+  }
+
+  .consultation-form-heading {
+    font-size: 22px;
+  }
+
+  .consultation-field {
+    font-size: 16px; /* Prevents zoom on iOS */
+    padding: 14px 16px;
+    min-height: 48px;
+  }
+
+  .consultation-submit-button {
+    min-height: 48px;
+    font-size: 16px;
+    padding: 14px 28px;
+  }
+
+  /* Footer Mobile */
+  .footer {
+    margin-left: 0;
+    padding: 50px 20px 25px;
+  }
+
+  .footer-content {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .footer-logo-text {
+    font-size: 28px;
+  }
+
+  .footer-title {
+    font-size: 16px;
+  }
+
+  .footer-description,
+  .footer-link,
+  .footer-address {
+    font-size: 13px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    text-align: center;
+    gap: 12px;
+  }
+
+  /* Scroll to Top Mobile */
+  .scroll-to-top {
+    width: 44px;
+    height: 44px;
+    bottom: 20px;
+    right: 20px;
+  }
+}
+
+/* Small Mobile Styles (320px - 480px) */
+@media (max-width: 480px) {
+  .hero {
+    padding: 0 15px;
+    min-height: auto;
+    margin-top: 80px; /* Keep hero below hamburger on small mobile too */
+  }
+
+  .hero-inner {
+    margin-left: -20px;
+  }
+
+  .hero-title {
+    transform: translateX(12px); /* Shift to the right on smaller mobile */
+  }
+
+  .hero-title h1 {
+    font-size: clamp(40px, 10vw, 80px);
+    letter-spacing: 0.2em;
+  }
+
+  .hero-subtitle {
+    font-size: clamp(7px, 0.9vw, 12px);
+    top: calc(50% + clamp(20px, 4vw, 50px));
+    left: calc(50% + clamp(30px, 5vw, 80px));
+  }
+
+  .can-wrapper {
+    width: clamp(180px, 35vw, 280px);
+  }
+
+  .hero-top {
+    display: none;
+  }
+
+  .hero-top .phone-numbers {
+    gap: 12px;
+  }
+
+  .hero-top .phone-link {
+    font-size: 8px;
+    gap: 5px;
+  }
+
+  .hero-top .phone-icon {
+    width: 11px;
+    height: 11px;
+  }
+
+  .hero-top .instagram-icon {
+    width: 14px;
+    height: 14px;
+  }
+
+  .right-tagline {
+    display: block !important;
+    position: relative !important;
+    right: auto !important;
+    top: auto !important;
+    transform: none !important;
+    writing-mode: horizontal-tb !important;
+    font-size: 10px;
+    padding: 25px 15px 0 15px;
+    margin-top: 0;
+    text-align: center;
+    max-height: none;
+  }
+
+  .hero {
+    overflow-x: hidden;
+    padding: 0 15px;
+    min-height: auto;
+  }
+
+  .hero-shadow {
+    width: clamp(150px, 45vw, 220px);
+    height: clamp(40px, 10vw, 60px);
+  }
+
+  .commitment-heading {
+    font-size: 20px;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+  }
+
+  .commitment-text {
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+  }
+
+  .wpr-feature-list {
+    flex-wrap: wrap !important;
+    gap: 15px !important;
+  }
+
+  .wpr-feature-list-item {
+    flex: 1 1 100%;
+    max-width: 100%;
+  }
+
+  .offer-title {
+    font-size: 18px;
+  }
+
+  .india-heading {
+    font-size: 20px;
+  }
+
+  .services-offer-heading {
+    font-size: 20px;
+  }
+
+  .consultation-form-heading {
+    font-size: 20px;
+  }
+
+  .footer-logo-text {
+    font-size: 24px;
+  }
+}
+
+/* Landscape Mobile Optimization */
+@media (max-width: 880px) and (orientation: landscape) {
+  .hero {
+    min-height: auto;
+    padding: 40px 30px;
+  }
+
+  .hero-title h1 {
+    font-size: clamp(40px, 8vw, 80px);
+  }
+
+  .can-wrapper {
+    max-width: 300px;
+  }
+}
+
+/* Touch Target Optimization */
+@media (hover: none) and (pointer: coarse) {
+  /* Ensure all interactive elements are at least 44x44px on touch devices */
+  .sidebar-item,
+  .social-icon,
+  .phone-link,
+  .instagram-link,
+  .consultation-submit-button,
+  .footer-link,
+  .footer-social-icon {
+    min-width: 44px;
+    min-height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  /* Remove hover effects on touch devices */
+  .sidebar-item:hover,
+  .social-icon:hover {
+    transform: none;
+  }
+}
+
+/* High DPI Displays */
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+  .logo-img,
+  .can-image,
+  .bottle-image {
+    image-rendering: -webkit-optimize-contrast;
+    image-rendering: crisp-edges;
+  }
+}
+
+  /* Additional Mobile Optimizations */
+@media (max-width: 680px) {
+  /* Ensure all images are responsive */
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  /* Fix overflow issues */
+  * {
+    max-width: 100%;
+  }
+
+  /* Commitment section specific fixes */
+  .commitment-section,
+  .commitment-inner,
+  .commitment-copy,
+  .wpr-feature-list-wrap,
+  .elementor-widget-container {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+    box-sizing: border-box;
+  }
+
+  /* Improve text readability */
+  body {
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+  }
+
+  /* Better form inputs on mobile */
+  input[type="text"],
+  input[type="email"],
+  input[type="tel"],
+  textarea {
+    font-size: 16px !important; /* Prevents zoom on iOS */
+  }
+
+  /* Fix iframe responsiveness */
+  iframe {
+    max-width: 100%;
+    height: auto;
+  }
+
+  /* Better spacing for sections */
+  section {
+    overflow-x: hidden;
+  }
+
+  /* Fix commitment model image */
+  .commitment-model-wrap {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+  }
+
+  .commitment-model {
+    max-width: 100%;
+    height: auto;
+  }
+
+  /* Fix India image */
+  .india-image-wrap {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+  }
+
+  .india-image {
+    max-width: 100%;
+    height: auto;
+  }
+
+  /* Fix offer splash image */
+  .offer-splash-image {
+    max-width: 100%;
+    height: auto;
+  }
+
+  /* Better button spacing */
+  .hero-btns,
+  .consultation-submit-button {
+    width: 100%;
+    max-width: 100%;
+  }
+}
+
+/* Print Styles */
+@media print {
+  .sidebar,
+  .mobile-menu-toggle,
+  .scroll-to-top {
+    display: none;
+  }
+
+  .page {
+    padding-left: 0;
+  }
+
+  .hero,
+  .commitment-section,
+  .bottles-section,
+  .offer-section,
+  .india-section,
+  .services-offer-section,
+  .consultation-section {
+    page-break-inside: avoid;
+  }
+}

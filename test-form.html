@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Consultation Form - Evercy</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: system-ui, -apple-system, sans-serif;
+            background: #050505;
+            color: #ffffff;
+            padding: 40px 20px;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: 12px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            padding: 40px;
+        }
+        
+        h1 {
+            font-size: 24px;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+        }
+        
+        .subtitle {
+            color: rgba(255, 255, 255, 0.7);
+            margin-bottom: 30px;
+            font-size: 14px;
+        }
+        
+        .form-group {
+            margin-bottom: 20px;
+        }
+        
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-size: 13px;
+            font-weight: 500;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: rgba(255, 255, 255, 0.8);
+        }
+        
+        input, textarea {
+            width: 100%;
+            padding: 12px 16px;
+            font-size: 14px;
+            color: #ffffff;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 8px;
+            font-family: inherit;
+        }
+        
+        input:focus, textarea:focus {
+            outline: none;
+            border-color: rgba(255, 255, 255, 0.3);
+            background: rgba(255, 255, 255, 0.08);
+        }
+        
+        textarea {
+            resize: vertical;
+            min-height: 100px;
+        }
+        
+        button {
+            width: 100%;
+            padding: 14px 32px;
+            font-size: 14px;
+            font-weight: 600;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: #ffffff;
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.1) 0%, rgba(255, 255, 255, 0.05) 100%);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        button:hover {
+            background: #ffffff;
+            color: #000000;
+            border-color: #ffffff;
+        }
+        
+        button:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+        }
+        
+        .message {
+            padding: 12px 16px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            font-size: 14px;
+            text-align: center;
+        }
+        
+        .message-success {
+            background: rgba(76, 175, 80, 0.2);
+            border: 1px solid rgba(76, 175, 80, 0.5);
+            color: #4caf50;
+        }
+        
+        .message-error {
+            background: rgba(244, 67, 54, 0.2);
+            border: 1px solid rgba(244, 67, 54, 0.5);
+            color: #f44336;
+        }
+        
+        .info-box {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 30px;
+        }
+        
+        .info-box h3 {
+            font-size: 14px;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+        }
+        
+        .info-box p {
+            font-size: 13px;
+            line-height: 1.6;
+            color: rgba(255, 255, 255, 0.7);
+        }
+        
+        .info-box code {
+            background: rgba(0, 0, 0, 0.3);
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-size: 12px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🧪 Test Consultation Form</h1>
+        <p class="subtitle">Use this page to test the email functionality</p>
+        
+        <div class="info-box">
+            <h3>📋 Testing Instructions</h3>
+            <p>
+                <strong>1.</strong> Fill in the form below with test data<br>
+                <strong>2.</strong> Click Submit to send emails<br>
+                <strong>3.</strong> Check both email inboxes:<br>
+                &nbsp;&nbsp;&nbsp;• Business email (receiver)<br>
+                &nbsp;&nbsp;&nbsp;• Test email (sender confirmation)<br>
+                <strong>4.</strong> Check browser console (F12) for any errors<br>
+                <strong>5.</strong> Check Network tab to see API response
+            </p>
+        </div>
+        
+        <div id="message-container"></div>
+        
+        <form id="test-form" method="post" action="php/send-consultation.php">
+            <div class="form-group">
+                <label for="name">Name *</label>
+                <input type="text" id="name" name="form_fields[name]" required placeholder="Test User">
+            </div>
+            
+            <div class="form-group">
+                <label for="phone">Mobile *</label>
+                <input type="tel" id="phone" name="form_fields[phone]" required placeholder="9542154643" pattern="[0-9()#&amp;+*-=.]+">
+            </div>
+            
+            <div class="form-group">
+                <label for="email">Email *</label>
+                <input type="email" id="email" name="form_fields[email]" required placeholder="test@example.com">
+            </div>
+            
+            <div class="form-group">
+                <label for="city">City *</label>
+                <input type="text" id="city" name="form_fields[city]" required placeholder="Siddipet">
+            </div>
+            
+            <div class="form-group">
+                <label for="state">State *</label>
+                <input type="text" id="state" name="form_fields[state]" required placeholder="Telangana">
+            </div>
+            
+            <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="form_fields[message]" placeholder="This is a test message"></textarea>
+            </div>
+            
+            <button type="submit" id="submit-btn">
+                <span id="submit-text">Submit Test</span>
+            </button>
+        </form>
+    </div>
+    
+    <script>
+        const form = document.getElementById('test-form');
+        const submitBtn = document.getElementById('submit-btn');
+        const submitText = document.getElementById('submit-text');
+        const messageContainer = document.getElementById('message-container');
+        
+        function showMessage(message, isSuccess) {
+            messageContainer.innerHTML = `<div class="message ${isSuccess ? 'message-success' : 'message-error'}">${message}</div>`;
+            
+            if (isSuccess) {
+                setTimeout(() => {
+                    messageContainer.innerHTML = '';
+                }, 5000);
+            }
+        }
+        
+        form.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            
+            submitBtn.disabled = true;
+            submitText.textContent = 'Sending...';
+            
+            const formData = new FormData(form);
+            
+            try {
+                const response = await fetch(form.action, {
+                    method: 'POST',
+                    body: formData
+                });
+                
+                const result = await response.json();
+                
+                console.log('Response:', result);
+                console.log('Status:', response.status);
+                
+                if (result.success) {
+                    showMessage(result.message || '✅ Emails sent successfully! Check your inboxes.', true);
+                    form.reset();
+                } else {
+                    showMessage(result.message || '❌ Error sending emails. Check console for details.', false);
+                }
+            } catch (error) {
+                console.error('Error:', error);
+                showMessage('❌ Network error. Check console for details.', false);
+            } finally {
+                submitBtn.disabled = false;
+                submitText.textContent = 'Submit Test';
+            }
+        });
+    </script>
+</body>
+</html>
+
